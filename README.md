@@ -1,0 +1,2 @@
+# .github
+MetaBankMoney organization profile
